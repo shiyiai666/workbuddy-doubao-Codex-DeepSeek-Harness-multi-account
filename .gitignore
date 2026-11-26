@@ -1,0 +1,107 @@
+# ===== VisualStudio 标准排除 =====
+## 用户特定文件
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## 构建结果
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio 缓存/临时
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.vspscc
+*.vssscc
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.tlog
+*.lastbuildstate
+*.cache
+*.ncb
+*.sdf
+*.opensdf
+*.opendb
+ipch/
+*.aps
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## 测试与覆盖率
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+*.trx
+
+# ===== 本项目专用：授权与发卡敏感文件（绝对不要提交） =====
+*private*
+*issuer*
+*keypair*/
+*.bin
+*.pfx
+*.snk
+*.key
+issuer-counter.txt
+发卡工具*
+LicenseIssuer.cs
+IssuerTool.cs
+Build-Issuer*.ps1
+
+# ===== 本项目专用：二进制与生成物（走 Releases，不进仓库） =====
+*.exe
+*.msi
+*.dll
+*.zip
+*.7z
+*.manifest.tmp
+__*.tmp
+v3920-tests/
+v39*-src/*-tests/
+
+# ===== 运行时数据（可能含账号信息） =====
+*.root
+FallbackBrowser/
+Accounts/
+Cache/
+*.log
+*.etl
+browser-status.json
+diagnostics*.json
+detect.json
+self-test.json
+diag.json
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.bak
+*.tmp
+~$*
